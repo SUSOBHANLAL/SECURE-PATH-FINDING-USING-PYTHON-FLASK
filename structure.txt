@@ -1,0 +1,18 @@
+flask_api/
+│
+├── app.py                     # Main entry point for the Flask application
+├── config.py                  # Configuration settings (e.g., database credentials, shapefile paths)
+├── requirements.txt           # Dependencies for the project
+├── routes/                    # Folder for API routes
+│   └── paths.py               # Route handlers for `/get_paths`
+├── services/                  # Business logic and helper functions
+│   ├── metro_service.py       # Functions related to metro stations and walking distances
+│   ├── graph_service.py       # Functions for graph operations (OSMnx, NetworkX)
+│   ├── db_service.py          # Database interaction logic
+│   └── shapefile_service.py   # Shapefile monitoring and database update logic
+└── utils/                     # Utility functions
+    └── exceptions.py          # Custom exceptions and error handling
+
+
+    pip uninstall Flask mysql-connector-python osmnx networkx geopy geopandas sqlalchemy watchdog -y
+pip install Flask mysql-connector-python osmnx networkx geopy geopandas sqlalchemy watchdog

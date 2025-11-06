@@ -1,0 +1,8 @@
+Flask==2.3.2
+mysql-connector-python==8.0.33
+osmnx==1.4.0
+networkx==3.1
+geopy==2.3.0
+geopandas==0.12.2
+sqlalchemy==1.4.46
+watchdog==3.0.0
